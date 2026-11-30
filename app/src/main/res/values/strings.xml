@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">AppPacientes</string>
+    <string name="nuevo_paciente">NUEVO PACIENTE</string>
+    <string name="nuhsa_hint">Identificador del paciente</string>
+    <string name="buscar_paciente">BUSCAR PACIENTE</string>
+
+    <string name="etiqueta_nombre">Nombre</string>
+    <string name="etiqueta_apellidos">Apellidos</string>
+    <string name="etiqueta_grupo_sanguineo">Grupo sanguíneo</string>
+    <string name="etiqueta_nuhsa">NUHSA</string>
+    <string name="paciente_no_encontrado">Paciente no encontrado</string>
+    <string name="error_busqueda">Error al consultar Firebase</string>
+
+    <string name="nuhsa_obligatorio">Introduce un NUHSA para buscar</string>
+    <string name="crear_paciente">CREAR</string>
+    <string name="editar_paciente">EDITAR</string>
+    <string name="nuhsa_automatico">Se generará automáticamente al guardar</string>
+    <string name="guardar_paciente">Guardar</string>
+    <string name="volver">Volver</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="eliminar_paciente">ELIMINAR</string>
+    <string name="confirmar_eliminacion">¿Seguro que desea eliminar este paciente?</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="campo_obligatorio">Este campo es obligatorio</string>
+    <string name="paciente_guardado">Paciente creado. Utilice NUHSA para buscarlo en la base.</string>
+    <string name="paciente_modificado">Paciente actualizado correctamente</string>
+    <string name="paciente_eliminado">Paciente eliminado correctamente</string>
+    <string name="error_operacion">No se ha podido completar la operación en Firebase</string>
+    <string name="error_generar_nuhsa">No se pudo generar un NUHSA. Inténtelo de nuevo.</string>
+</resources>
